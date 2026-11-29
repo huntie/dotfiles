@@ -55,6 +55,8 @@ cask 'hiddenbar'
 cask 'pictogram'
 cask 'slack'
 cask 'spotify'
+cask 't3-code'
+cask 'tailscale-app'
 cask 'tower'
 cask 'visual-studio-code'
 mas 'iA Writer', id: 775737590
