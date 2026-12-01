@@ -15,6 +15,8 @@ cask 'thebrowsercompany-dia'
 # Command line apps
 
 brew 'bat'
+brew 'ccache'
+brew 'cmake'
 brew 'direnv'
 brew 'fd'
 brew 'findutils'
@@ -38,6 +40,7 @@ brew 'python'
 brew 'ranger'
 brew 'reattach-to-user-namespace'
 brew 'ripgrep'
+brew 'sapling'
 brew 'sqlite'
 brew 'stow'
 brew 'tmux'
@@ -76,8 +79,9 @@ mas 'Microsoft To Do', id: 1274495053
 # brew 'optipng'
 
 # Xcode
-# brew 'xcodes'
-# brew 'aria2'
+brew 'xcodes'
+brew 'aria2'
+brew 'cocoapods'
 # cask 'sf-symbols'
 
 # JDK

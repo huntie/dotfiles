@@ -1,0 +1,48 @@
+cask_args adopt: true
+
+tap "xcodesorg/made"
+
+brew "agent-browser"
+brew "bat"
+brew "bloaty"
+brew "ccache"
+brew "cmake"
+brew "fd"
+brew "fish"
+brew "fnm"
+brew "fzf"
+brew "gh"
+brew "git"
+brew "git-lfs"
+brew "htop"
+brew "jq"
+brew "mole"
+brew "mosh"
+brew "neovim"
+brew "node@24"
+brew "ripgrep"
+brew "sapling"
+brew "stow"
+brew "tmux"
+brew "uv"
+brew "watchman"
+brew "yarn"
+
+# Xcode
+brew "aria2"
+brew "cocoapods"
+brew "xcodes"
+
+# Android
+brew "kotlin"
+brew "openjdk@17"
+cask "android-commandlinetools"
+
+# Apps
+cask "claude-code"
+cask "cursor"
+cask "ghostty"
+cask "google-chrome"
+cask "gpg-suite-no-mail"
+cask "grok-bot"
+cask "t3-code"
