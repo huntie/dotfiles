@@ -30,6 +30,9 @@
     "package.json": "package-lock.json, yarn.lock, pnpm-lock.yaml, bun.lockb"
   },
   "extensions.autoCheckUpdates": false,
+  "files.associations": {
+    "Brewfile.*": "ruby"
+  },
   "files.insertFinalNewline": true,
   "files.saveConflictResolution": "overwriteFileOnDisk",
   "files.trimTrailingWhitespace": true,
