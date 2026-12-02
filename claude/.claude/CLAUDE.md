@@ -57,7 +57,7 @@
 ### Commits
 
 - Do not create or amend commits unless explicitly asked.
-- Always use the `/commit-msg` skill to generate commit messages (git or hg/sl).
+- Always use the `/commit-msg` skill to generate commit messages (git or hg/sl), or `/commit-msg-lite` where its description fits.
 - When amending a commit, also update the commit message to reflect the new changes.
 - In hg/sl repos, Phabricator is the source of truth for commit messages. When editing a message, always `jf sync` first to pull the latest, then propagate changes back via `jf submit --draft --update-fields`.
 
