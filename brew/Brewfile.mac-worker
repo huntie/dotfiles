@@ -23,6 +23,7 @@ brew "node@24"
 brew "ripgrep"
 brew "sapling"
 brew "stow"
+brew "tailscale"  # tailscaled as system LaunchDaemon (install-system-daemon), not the tailscale-app cask
 brew "tmux"
 brew "uv"
 brew "watchman"
