@@ -2,3 +2,4 @@
 	email = huntie@expo.dev
 [devroot]
 	vcs = sapling
+	signOff = true
