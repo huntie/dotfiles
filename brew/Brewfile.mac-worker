@@ -27,7 +27,6 @@ brew "tailscale"  # tailscaled as system LaunchDaemon (install-system-daemon), n
 brew "tmux"
 brew "uv"
 brew "watchman"
-brew "yarn"
 
 # Xcode
 brew "aria2"
@@ -40,8 +39,8 @@ brew "openjdk@17"
 cask "android-commandlinetools"
 
 # Apps
+cask "betterdisplay"  # headless virtual display for Screen Sharing
 cask "claude-code"
-cask "cursor"
 cask "ghostty"
 cask "google-chrome"
 cask "gpg-suite-no-mail"
