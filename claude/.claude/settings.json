@@ -1,5 +1,6 @@
 {
   "model": "opus",
+  "cleanupPeriodDays": 365,
   "modelSettings": {
     "claude-opus-5": {
       "effortLevel": "xhigh"
